@@ -1,0 +1,12 @@
+
+Pashmina shawls are one of the most diverse accessories in any woman's wardrobe and having at least one ready to wear is a must. They can be incredibly functional and can be worn a number of different ways to create different looks. The key however is to be sure to know how to wear pashmina shawls.
+
+As well as like a stylish addition to any outfit, pashmina scarves will also keep you warm on those freezing winter nights. They may be used as a wrap around scarf for your guitar neck, shoulders and back or as a chunkier headband for the neck. Very much of the time they are available in [cashmere](https://www.pashminawear.dk/cashmere-torklaeder)colors which will convert however, plainest of apparel.
+
+How you will wear your pashmina will explain a lot about you. To get instance, a pashmina worn about the neck and knotted is favored by people working in the towns while a pashmina chucked over an everyday coat is often worn by people who religiously follow fashion. Hollywood celebrities required to wearing two pashminas woven into the other person to make a multi-colored aspect while those off for a night at the theater or opera commonly wear pashminas as a stole.
+
+For something completely different, it's also possible to use a pashmina as a head headband or even as a belt or sarong. Also, they are well suited for nursing mothers as they provide privacy for anyone who should health care worker their baby in public areas. While you will see, the options are literally unlimited. If you have a specific image you want to produce, then a pashmina could well help you achieve this.
+
+However, do not forget that if you do not treatment for your shawl, it will not last. Hand-washing in cold water is the best way to keep it clean as dry cleaning could be too harsh and cleaning it in a machine only will ruin it. Use a mild constructed from wool detergent and allow it to air dry. Running it in a dried towel will help remove excess water, however make sure it is set flat after to remove any creases. Once it is dry, an extremely very soft brush can be used to revive the structure.
+
+Once you know how to put on pashmina shawls and how to take care of them, you can try combining and matching with colors and styles. These are the perfect accessory for day or night and are light enough to be stored away in a bag if the weather becomes too warm. If you don't have one, it could be time to go and get one and get ready for winter in style.
